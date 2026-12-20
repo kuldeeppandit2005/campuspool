@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusPool by Swiggy — IIIT Gwalior prototype</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="stage">
+    <div class="phone">
+      <header class="topbar">
+        <div class="brand" onclick="go('home')">
+          <span class="logo">●</span>
+          <div><b>CampusPool</b><small id="hostelLabel">by Swiggy</small></div>
+        </div>
+        <div class="topright">
+          <span id="modeBadge" class="badge">DEMO</span>
+          <button id="connectBtn" class="ghost hidden" onclick="connectSwiggy()">Connect Swiggy</button>
+        </div>
+      </header>
+      <main id="view"></main>
+      <nav class="tabbar">
+        <button data-tab="home" onclick="go('home')"><span>🏠</span>Home</button>
+        <button data-tab="chat" onclick="go('chat')"><span>🤖</span>Copilot</button>
+        <button data-tab="orders" onclick="go('orders')"><span>🧾</span>Orders</button>
+        <button data-tab="outing" onclick="go('outing')"><span>🍽️</span>Outing</button>
+        <button data-tab="admin" onclick="go('admin')"><span>📊</span>Admin</button>
+      </nav>
+      <div id="toast" class="toast hidden"></div>
+    </div>
+
+    <aside class="mcp" id="mcpPanel">
+      <div class="mcp-head">
+        <div><b>Swiggy MCP calls</b><small id="mcpMode">live log</small></div>
+        <button class="ghost small" onclick="toggleConsole()">Console</button>
+      </div>
+      <div id="mcpConsole" class="mcp-console hidden">
+        <select id="cServer"><option>food</option><option>dineout</option><option>im</option><option>scenes</option></select>
+        <button class="ghost small" onclick="listTools()">List tools</button>
+        <input id="cTool" placeholder="tool name e.g. get_addresses" />
+        <textarea id="cArgs" rows="3">{}</textarea>
+        <button class="primary small" onclick="callConsole()">Call tool</button>
+        <pre id="cOut"></pre>
+      </div>
+      <div id="mcpLog" class="mcp-log"></div>
+    </aside>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

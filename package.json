@@ -1,0 +1,19 @@
+{
+  "name": "campuspool-swiggy-prototype",
+  "version": "1.0.0",
+  "description": "CampusPool by Swiggy - slot-pooled hostel delivery + AI Mess-Skip Copilot (Swiggy MCP prototype)",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
